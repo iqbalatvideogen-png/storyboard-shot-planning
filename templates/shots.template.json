@@ -1,0 +1,18 @@
+[
+  {
+    "id": "S001",
+    "beat": "B01",
+    "start": 0.0,
+    "end": 2.4,
+    "visual": "One sentence: the viewer sees <object> do <action>, showing <idea>",
+    "camera": "<size>, <move from->to>, motive: <why>",
+    "text_on_screen": "<max one phrase or number>",
+    "sfx": [{"t": 0.0, "sfx": "whoosh", "gain": 0.7}],
+    "style_skill": "<style-skill-name>",
+    "vo": "<narration words in this shot>",
+    "transition": "cut",
+    "characters": [],
+    "aspect_notes": "9:16: <what changes in vertical>",
+    "flags": []
+  }
+]
