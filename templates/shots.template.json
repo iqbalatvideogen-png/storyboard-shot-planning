@@ -1,0 +1,19 @@
+[
+  {
+    "id": "S001",
+    "beat": "B01",
+    "act": 1,
+    "start": 0.0,
+    "end": 2.4,
+    "visual": "The viewer sees <object> do <action> in <place>, revealing <idea>. Build: container 0-0.3s, main shape 0.3-1.6s, highlight on <punch word> 1.6-2.4s, hold 1.0s",
+    "camera": "<size>, <move from->to>, motive: <why>",
+    "text_on_screen": "<max one phrase or number>",
+    "sfx": [{"t": 0.0, "sfx": "whoosh", "gain": 0.7}],
+    "style_skill": "<style-skill-name>",
+    "vo": "<narration words in this shot>",
+    "transition": "cut",
+    "characters": [],
+    "aspect_notes": "9:16: <what changes in vertical>",
+    "flags": []
+  }
+]
